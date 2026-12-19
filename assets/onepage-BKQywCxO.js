@@ -1,4 +1,4 @@
-import{a as e,c as t,i as n,n as r,r as i,s as a,t as o}from"./data-Cn2jhhoP.js";var s=e=>e.replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/>/g,`&gt;`).replace(/"/g,`&quot;`),c=3,l=a.map(e=>{let t=e.points.slice(0,c).map(e=>`<li>${s(e.text)}</li>`).join(``);return`
+import{a as e,c as t,i as n,n as r,r as i,s as a,t as o}from"./data-D-aT01Hm.js";var s=e=>e.replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/>/g,`&gt;`).replace(/"/g,`&quot;`),c=3,l=a.map(e=>{let t=e.points.slice(0,c).map(e=>`<li>${s(e.text)}</li>`).join(``);return`
       <article class="job">
         <div class="job-head">
           <span class="job-title">${s(e.title)}</span>
